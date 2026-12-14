@@ -6,9 +6,9 @@
   "description": "${mod_description}",
   "authors": ["Odtheking"],
   "contact": {
-    "homepage": "https://modrinth.com/mod/odin",
-    "sources": "https://github.com/odtheking/Odin",
-    "issues": "https://github.com/odtheking/Odin/issues"
+    "homepage": "https://github.com/Fredx69/Odin-Nebula",
+    "sources": "https://github.com/Fredx69/Odin-Nebula",
+    "issues": "https://github.com/Fredx69/Odin-Nebula/issues"
   },
   "icon": "assets/odin/icon.png",
   "license": "BSD 3-Clause",
